@@ -1,88 +1,42 @@
 /**
  * Single source of truth for all portfolio copy, links, and structured data.
- * Search for "TODO" to fill in any missing links, dates, or descriptions.
  */
 export const content = {
   meta: {
     name: 'Kevin Macharia Kikuvi',
     shortName: 'K. Macharia',
-    location: 'Nairobi, Kenya',
+    location: 'Kenya',
   },
 
   nav: [
-    { id: 'projects', label: 'Projects' },
+    { id: 'about', label: 'About' },
     { id: 'experience', label: 'Experience' },
+    { id: 'projects', label: 'Projects' },
     { id: 'skills', label: 'Skills' },
+    { id: 'education', label: 'Education' },
+    { id: 'certifications', label: 'Certifications' },
     { id: 'contact', label: 'Contact' },
   ],
 
   hero: {
-    eyebrow: 'Nairobi, Kenya',
+    eyebrow: 'Based in Kenya',
     name: 'Kevin Macharia Kikuvi',
     tagline:
-      'IT professional working across networking, IT backend support, and software development.',
+      'Software Developer · Networking and Fiber Technician · AI Training',
     links: {
-      workLabel: 'View work',
+      workLabel: 'View projects',
       workHref: '#projects',
-      cvLabel: 'CV',
-      // TODO: Place your CV PDF in public/cv/ and set cvHref to '/cv/your-cv.pdf'
-      cvHref: 'TODO',
+      resumeLabel: 'Download Resume',
+      resumeHref: '/resume.pdf',
+      resumeDownloadName: 'Kevin_Macharia_Kikuvi_Resume.pdf',
     },
   },
 
-  projects: {
-    indexLabel: '01 / Projects',
-    heading: 'Selected work',
-    items: [
-      {
-        id: 'campus-event-management',
-        number: '01',
-        title: 'Tukio — Campus Event Management System with ML recommendations',
-        year: '2026',
-        category: 'Software & ML',
-        summary:
-          'Mobile-first campus event recommendation app for DeKUT pairing a swipeable event feed with TF-IDF content filtering, TruncatedSVD collaborative filtering, and contextual urgency.',
-        stack: ['Python', 'FastAPI', 'React', 'Vite', 'Scikit-learn'],
-        repoUrl: 'https://github.com/KevinMacharia-667/DEKUT-DEEMS',
-        liveUrl: 'https://tukio-web.onrender.com',
-      },
-      {
-        id: 'dekut-deems',
-        number: '02',
-        title: 'DEKUT-DEEMS',
-        year: '2026',
-        category: 'Software / Systems',
-        summary:
-          'TODO: Add a brief, factual description of DEKUT-DEEMS and your contribution.',
-        stack: ['Python', 'FastAPI', 'React'],
-        repoUrl: 'https://github.com/KevinMacharia-667/DEKUT-DEEMS',
-        liveUrl: '',
-      },
-      {
-        id: 'word-of-the-day',
-        number: '03',
-        title: 'Word of the Day Android app',
-        year: 'TODO',
-        category: 'Mobile (Android)',
-        summary:
-          'TODO: Add a brief, factual description of the Android app and its core features.',
-        stack: ['Android', 'TODO: Add language/tools'],
-        repoUrl: 'TODO',
-        liveUrl: '',
-      },
-      {
-        id: 'personal-portfolio',
-        number: '04',
-        title: 'Personal Portfolio Website',
-        year: '2026',
-        category: 'Web',
-        summary:
-          'Single-page portfolio built with React, Vite, and CSS Modules, using a single local content file for easy updates and deployed on Vercel.',
-        stack: ['React', 'Vite', 'CSS Modules', 'Vercel'],
-        repoUrl: 'https://github.com/KevinMacharia-667/PORTFOLIO',
-        liveUrl: '',
-      },
-    ],
+  about: {
+    indexLabel: '01 / About',
+    heading: 'About',
+    summary:
+      'IT specialist who builds and deploys web and Android apps, with hands-on fiber network experience. CCNA certified.',
   },
 
   experience: {
@@ -90,69 +44,159 @@ export const content = {
     heading: 'Experience',
     items: [
       {
-        id: 'optigrid',
-        organization: 'OptiGrid',
-        role: 'Fiber Network Work', // TODO: Replace with your exact job title if desired
-        period: 'TODO: Dates',
-        location: 'Kenya', // TODO: Confirm city/location if needed
+        id: 'ai-training',
+        organization: 'Outlier / Handshake / micro1',
+        role: 'AI Training Contractor',
+        period: 'Aug 2026 to present',
+        location: 'Remote',
         points: [
-          'Terminal setup',
-          'Routing',
-          'Cabling',
-          'Fusion splicing',
-          'Optical power testing',
+          'Evaluate model responses',
+          'Write and refine prompts',
+          'Data annotation including Swahili',
         ],
       },
       {
-        id: 'ai-annotation',
-        organization: 'Outlier, Handshake & micro1',
-        role: 'AI Annotation', // TODO: Replace with your exact role title if desired
-        period: 'TODO: Dates',
-        location: 'Remote',
+        id: 'optigrid',
+        organization: 'OptiGrid',
+        role: 'Fiber Network Technician',
+        period: 'Feb 2026 to Aug 2026',
+        location: 'Kenya',
         points: [
-          'AI annotation work across Outlier, Handshake, and micro1.',
-          // TODO: Add specific annotation tasks or domains if you want to highlight them
+          'Drop cable installation',
+          'Fusion splicing',
+          'Optical power and signal loss testing',
+          'ONU setup',
+          'Fiber access terminals',
         ],
+      },
+    ],
+  },
+
+  projects: {
+    indexLabel: '03 / Projects',
+    heading: 'Projects',
+    items: [
+      {
+        id: 'dekut-event-management',
+        number: '01',
+        title: 'DeKUT Event Management System',
+        category: 'Web / Full Stack',
+        summary:
+          'Tag-based event recommendations, role-based access control, event uploads, and email notifications. 45% increase in event attendance.',
+        stack: ['Next.js', 'React', 'Neon', 'Render'],
+        liveUrl: 'https://tukio-web.onrender.com/',
+        repoUrl: 'https://github.com/KevinMacharia-667/DEKUT-DEEMS',
+      },
+      {
+        id: 'personal-blog',
+        number: '02',
+        title: 'Personal Blog',
+        category: 'Web / Front End',
+        summary: 'Responsive front-end blog on Vercel.',
+        stack: ['Vercel'],
+        liveUrl: 'https://blog-page-pearl-psi.vercel.app/',
+        repoUrl: 'https://github.com/KevinMacharia-667/BlogPage',
+      },
+      {
+        id: 'word-of-the-day',
+        number: '03',
+        title: 'Word of the Day',
+        category: 'Android',
+        summary:
+          'Android app in Kotlin and Jetpack Compose with a home-screen widget and daily notifications.',
+        stack: ['Kotlin', 'Jetpack Compose'],
+        liveUrl: '',
+        repoUrl: '',
+      },
+      {
+        id: 'personal-portfolio',
+        number: '04',
+        title: 'Personal Portfolio Website',
+        category: 'Web / Front End',
+        summary:
+          'Single-page portfolio built with React, Vite, and CSS Modules. Live deployment link pending.',
+        stack: ['React', 'Vite', 'CSS Modules'],
+        liveUrl: '',
+        repoUrl: 'https://github.com/KevinMacharia-667/PORTFOLIO',
       },
     ],
   },
 
   skills: {
-    indexLabel: '03 / Skills',
+    indexLabel: '04 / Skills',
     heading: 'Skills',
     groups: [
       {
-        label: 'Networking & Infrastructure',
+        label: 'Languages & Web / Mobile',
         items: [
-          'Terminal setup',
-          'Routing',
-          'Cabling',
-          'Fusion splicing',
-          'Optical power testing',
+          'Python',
+          'JavaScript',
+          'Kotlin',
+          'HTML',
+          'CSS',
+          'Next.js',
+          'React',
+          'Jetpack Compose',
         ],
       },
       {
-        label: 'Software & IT Support',
+        label: 'Data & Simulation',
+        items: ['Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'SimPy'],
+      },
+      {
+        label: 'Tools, Platforms & Networking',
         items: [
-          'IT backend support',
-          'Software development',
-          'Android development',
-          // TODO: Add specific languages, frameworks, or databases (e.g., Python, Kotlin, SQL)
+          'Git',
+          'GitHub',
+          'Render',
+          'Vercel',
+          'Neon',
+          'Cisco Packet Tracer',
         ],
       },
       {
-        label: 'AI & Data',
-        items: ['AI annotation'],
+        label: 'Video Editing & 3D',
+        items: [
+          'Video editing',
+          'Kdenlive (learning)',
+          'Blender & 3D modelling (fundamentals)',
+        ],
+      },
+      {
+        label: 'Spoken Languages',
+        items: ['English', 'Swahili', 'Kikuyu', 'Kamba'],
       },
     ],
   },
 
+  education: {
+    indexLabel: '05 / Education',
+    heading: 'Education',
+    items: [
+      {
+        id: 'dekut-bsc-it',
+        degree: 'BSc Information Technology',
+        institution: 'Dedan Kimathi University of Technology',
+        period: 'Sep 2023 to present',
+      },
+    ],
+  },
+
+  certifications: {
+    indexLabel: '06 / Certifications',
+    heading: 'Certifications',
+    items: [
+      'CCNA',
+      'IBM Introduction to Generative AI',
+      'Kenya Film Commission Video Editing',
+    ],
+  },
+
   contact: {
-    indexLabel: '04 / Contact',
-    heading: 'Get in touch',
-    note: 'Open to networking, IT backend support, and software development roles.',
+    indexLabel: '07 / Contact',
+    heading: 'Contact',
+    note: 'Available for software development, networking, and AI training opportunities.',
     email: 'itskikuvi2003@gmail.com',
-    whatsapp: '+254112325672',
     links: [
       {
         label: 'GitHub',
@@ -160,14 +204,14 @@ export const content = {
       },
       {
         label: 'LinkedIn',
-        // TODO: Paste your LinkedIn profile URL
-        href: 'TODO',
+        text: 'Kevin Macharia Kikuvi (URL available on request)',
+        href: '',
       },
     ],
   },
 
   footer: {
     copyright: 'Kevin Macharia Kikuvi',
-    location: 'Nairobi, Kenya',
+    location: 'Kenya',
   },
 };

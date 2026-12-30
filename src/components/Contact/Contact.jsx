@@ -1,8 +1,6 @@
 import styles from './Contact.module.css';
 
 export function Contact({ data, sectionClassName, railClassName, bodyClassName }) {
-  const whatsappDigits = data.whatsapp ? data.whatsapp.replace(/\D/g, '') : '';
-
   return (
     <section
       id="contact"
@@ -27,47 +25,27 @@ export function Contact({ data, sectionClassName, railClassName, bodyClassName }
             </a>
           </div>
 
-          {data.whatsapp && (
-            <div className={styles.row}>
-              <span className={styles.label}>WhatsApp</span>
-              <a
-                href={`https://wa.me/${whatsappDigits}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.socialLink}
-              >
-                {data.whatsapp}
-              </a>
-            </div>
-          )}
-
           <div className={styles.row}>
             <span className={styles.label}>Links</span>
             <ul className={styles.links}>
-              {data.links.map((link) => {
-                const isTodo = !link.href || link.href === 'TODO';
-                return (
-                  <li key={link.label}>
-                    {isTodo ? (
-                      <span
-                        className={styles.todo}
-                        title={`TODO: Add your ${link.label} URL in src/data/content.js`}
-                      >
-                        {link.label} (TODO)
-                      </span>
-                    ) : (
-                      <a
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.socialLink}
-                      >
-                        {link.label}
-                      </a>
-                    )}
-                  </li>
-                );
-              })}
+              {data.links.map((link) => (
+                <li key={link.label}>
+                  {link.href ? (
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.socialLink}
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <span className={styles.todo}>
+                      {link.label}: {link.text}
+                    </span>
+                  )}
+                </li>
+              ))}
             </ul>
           </div>
         </div>

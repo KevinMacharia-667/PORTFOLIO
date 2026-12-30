@@ -1,6 +1,6 @@
 import styles from './Nav.module.css';
 
-export function Nav({ brand, items, activeSection }) {
+export function Nav({ brand, items, activeSection, scrollProgress = 0 }) {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
@@ -26,6 +26,11 @@ export function Nav({ brand, items, activeSection }) {
           </ul>
         </nav>
       </div>
+      <div
+        className={styles.progress}
+        style={{ transform: `scaleX(${scrollProgress})` }}
+        aria-hidden="true"
+      />
     </header>
   );
 }

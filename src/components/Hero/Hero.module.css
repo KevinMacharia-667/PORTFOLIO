@@ -57,23 +57,20 @@
   color: var(--accent);
 }
 
-.secondaryLink {
+.resumeButton {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
   font-size: var(--text-sm);
-  color: var(--text-muted);
-  text-decoration: underline;
-  text-decoration-color: var(--border);
-  text-underline-offset: 0.35em;
+  font-weight: 500;
+  color: var(--text);
+  border: 1px solid var(--text);
+  text-decoration: none;
+  transition: background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
 }
 
-.secondaryLink:hover {
-  color: var(--accent);
-  text-decoration-color: var(--accent);
-}
-
-.todoLink {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--text-muted);
-  border-bottom: 1px dashed var(--border);
-  padding-bottom: 0.15rem;
+.resumeButton:hover {
+  background-color: var(--text);
+  color: var(--bg);
 }

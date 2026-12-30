@@ -66,31 +66,31 @@ export function Projects({ data, sectionClassName, railClassName, bodyClassName 
                           ))}
                         </ul>
 
-                        <div className={styles.links}>
-                          {hasRepo ? (
-                            <a
-                              href={project.repoUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className={styles.link}
-                            >
-                              GitHub
-                            </a>
-                          ) : (
-                            <span className={styles.todo}>Repo (TODO)</span>
-                          )}
+                        {(hasLive || hasRepo) && (
+                          <div className={styles.links}>
+                            {hasLive && (
+                              <a
+                                href={project.liveUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={styles.link}
+                              >
+                                Live
+                              </a>
+                            )}
 
-                          {hasLive && (
-                            <a
-                              href={project.liveUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className={styles.link}
-                            >
-                              Live
-                            </a>
-                          )}
-                        </div>
+                            {hasRepo && (
+                              <a
+                                href={project.repoUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={styles.link}
+                              >
+                                Code
+                              </a>
+                            )}
+                          </div>
+                        )}
                       </div>
                     </div>
                   </div>

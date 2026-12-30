@@ -53,12 +53,28 @@
 }
 
 .active {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
+  color: var(--text);
+  font-weight: 500;
+  border-bottom-color: var(--text);
 }
 
-@media (max-width: 480px) {
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--text);
+  transform-origin: left;
+  transition: transform 80ms linear;
+}
+
+@media (max-width: 640px) {
   .list {
-    gap: 0.9rem;
+    gap: 0.55rem 0.9rem;
+  }
+
+  .link {
+    font-size: var(--text-xs);
   }
 }

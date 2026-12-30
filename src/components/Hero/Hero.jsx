@@ -1,8 +1,6 @@
 import styles from './Hero.module.css';
 
 export function Hero({ data }) {
-  const hasCv = data.links.cvHref && data.links.cvHref !== 'TODO';
-
   return (
     <section id="top" className={styles.hero} aria-label="Introduction">
       <div className={styles.content}>
@@ -16,22 +14,14 @@ export function Hero({ data }) {
             <span aria-hidden="true">→</span>
           </a>
 
-          {hasCv ? (
+          {data.links.resumeHref && (
             <a
-              href={data.links.cvHref}
-              className={styles.secondaryLink}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={data.links.resumeHref}
+              download={data.links.resumeDownloadName}
+              className={styles.resumeButton}
             >
-              {data.links.cvLabel}
+              {data.links.resumeLabel}
             </a>
-          ) : (
-            <span
-              className={styles.todoLink}
-              title="TODO: Add your CV PDF to public/cv/ and update src/data/content.js"
-            >
-              {data.links.cvLabel} (TODO)
-            </span>
           )}
         </div>
       </div>
