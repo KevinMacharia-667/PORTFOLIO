@@ -69,6 +69,29 @@
   color: var(--text-muted);
 }
 
+.actions {
+  padding-top: 0.25rem;
+}
+
+.whatsappButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text);
+  border: 1px solid var(--text);
+  text-decoration: none;
+  transition: background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+.whatsappButton:hover {
+  background-color: var(--text);
+  color: var(--bg);
+}
+
 @media (max-width: 480px) {
   .row {
     grid-template-columns: 1fr;

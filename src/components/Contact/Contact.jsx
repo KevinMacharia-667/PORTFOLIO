@@ -25,6 +25,15 @@ export function Contact({ data, sectionClassName, railClassName, bodyClassName }
             </a>
           </div>
 
+          {data.phone && (
+            <div className={styles.row}>
+              <span className={styles.label}>Phone</span>
+              <a href={`tel:${data.phone}`} className={styles.socialLink}>
+                {data.phone}
+              </a>
+            </div>
+          )}
+
           <div className={styles.row}>
             <span className={styles.label}>Links</span>
             <ul className={styles.links}>
@@ -48,6 +57,20 @@ export function Contact({ data, sectionClassName, railClassName, bodyClassName }
               ))}
             </ul>
           </div>
+
+          {data.whatsappUrl && (
+            <div className={styles.actions}>
+              <a
+                href={data.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.whatsappButton}
+              >
+                <span>Message on WhatsApp</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </section>

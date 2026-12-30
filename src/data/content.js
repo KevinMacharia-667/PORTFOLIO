@@ -197,6 +197,8 @@ export const content = {
     heading: 'Contact',
     note: 'Available for software development, networking, and AI training opportunities.',
     email: 'itskikuvi2003@gmail.com',
+    phone: '+254112325672',
+    whatsappUrl: 'https://wa.me/254112325672',
     links: [
       {
         label: 'GitHub',
